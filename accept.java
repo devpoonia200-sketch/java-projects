@@ -1,5 +1,5 @@
 import java.util.*;
-class accept
+class acceptthechracter
 {
     public static void main()
     {
